@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🔐 TikTok-SSL-Pinning-Bypass
-📡 Capture and inspect TikTok's network traffic on Android — no root required.
+SSL pinning bypass for TikTok on Android to inspect HTTPS traffic on non-rooted devices.
 
 > 💡 **GOOD NEWS:** You do **not** need a rooted device to use this! It works flawlessly on **non-rooted** devices and has been successfully tested using **Mitmproxy** in a non-root environment.
 
@@ -10,7 +10,7 @@
 ---
 
 ## 📌 Latest Bypassed and Tested App Details
-- App version: **47.0.3**
+- App version: **48.2.4**
 - Architecture: **arm64-v8a, armeabi-v7a**
 - Tools Used for test: [Mitmproxy](https://mitmproxy.org/), [Reqable](https://reqable.com/).
 - For any inquiries, please contact me on Telegram [https://t.me/SHAJON](https://t.me/SHAJON)
@@ -23,7 +23,7 @@
 ---
 
 ## 🎥 Evidence
-![TikTok Android](assets/v47.0.3.jpg)
+![TikTok Android](assets/v48.2.4.png)
 
 ---
 
@@ -61,14 +61,20 @@
   </thead>
   <tbody>
     <tr>
-      <td rowspan="2" align="center"><code>com.zhiliaoapp.musically</code></td>
-      <td align="center">47.0.3</td>
+      <td rowspan="3" align="center"><code>com.zhiliaoapp.musically</code></td>
+      <td align="center">48.2.4</td>
       <td align="center">✅ Bypassed</td>
       <td align="center">✅ Yes</td>
       <td colspan="2" align="center"><a href="https://t.me/SHAJON">Contact Telegram</a></td>
     </tr>
     <tr>
-      <td align="center">46.4.3</td>
+      <td align="center">47.0.1</td>
+      <td align="center">✅ Bypassed</td>
+      <td align="center">✅ Yes</td>
+      <td colspan="2" align="center"><a href="https://github.com/shajon-dev/TikTok-SSL-Pinning-Bypass/releases">Download Link</a></td>
+    </tr>
+    <tr>
+      <td align="center">46.3.2</td>
       <td align="center">✅ Bypassed</td>
       <td align="center">✅ Yes</td>
       <td colspan="2" align="center"><a href="https://github.com/shajon-dev/TikTok-SSL-Pinning-Bypass/releases">Download Link</a></td>
@@ -89,20 +95,20 @@
 ---
 
 ## 📱 Requirements
-1. 📱 **No root needed** — runs on real Android phones and Android AVD emulators. **We strongly suggest using ONLY a real Android phone or Android Studio AVD emulator.**
-2. 🔎 **Pick the right architecture (ABI).** The provided builds are for **`arm64-v8a`** and **`armeabi-v7a`** architectures. Check your device's ABI first (recommended) with the ADB command below to ensure compatibility:
+1. **Device Support:** Works on real Android phones and Android Studio AVD emulators. We strongly recommend using **only a real Android phone or an Android Studio AVD emulator**.
+2. **Device Architecture (ABI):** The provided builds target `arm64-v8a` and `armeabi-v7a`. Check your device's ABI first using the ADB command below (or a device-info app like CPU-Z) to ensure compatibility:
    ```bash
    adb shell getprop ro.product.cpu.abi
    ```
-   - 📱 **Real Android phone / AVD Emulator** → should be **`arm64-v8a`** or **`armeabi-v7a`**
-3. 🔄 Traffic capture tools: [Mitmproxy](https://mitmproxy.org/).
+   - **Real Android phone / AVD emulator:** usually `arm64-v8a` or `armeabi-v7a`
+3. **Traffic Capture Tool:** A proxy tool such as [Mitmproxy](https://mitmproxy.org/).
 
 ---
 
 ## 🔧 Setup Process
- 1. ⬇️ **Download the patched APK** from the [GitHub Releases](https://github.com/SHAJON-404/TikTok-SSL-Pinning-Bypass/releases) page, choosing the file that matches your device architecture (`arm64-v8a` or `armeabi-v7a`).
- 2. 📲 **Install the APK** on your Android device (uninstall the original app first if it is already installed).
- 3. 🔄 Configure a proxy and use **mitmproxy** or **mitmweb** to capture and monitor TikTok network traffic.
+1. **Download the patched APK:** Open our Telegram bot ([https://t.me/sslbypass_bot](https://t.me/sslbypass_bot)).
+2. **Install the APK:** Install the downloaded APK on your Android device (uninstall the official TikTok app first if it is already installed).
+3. **Capture Traffic:** Configure your device's Wi-Fi proxy to point to [Mitmproxy](https://mitmproxy.org/) to inspect and monitor TikTok network traffic.
  4. ✅ **No root required** — this works on non-rooted devices as well.
 
 ---
